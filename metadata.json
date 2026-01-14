@@ -1,0 +1,5 @@
+{
+  "name": "AliveCheck (活着吗)",
+  "description": "A safety-check application for solo dwellers. Users check in daily; if they fail to do so for a configured period, emergency contacts are notified automatically via Gemini-powered intelligent alerts.",
+  "requestFramePermissions": []
+}
